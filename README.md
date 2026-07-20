@@ -1,10 +1,11 @@
 <h1 align="center">Hi, I'm Revathi Polisetty</h1>
 <h3 align="center">Software Engineer who loves coding, design, optimization and fixing</h3>
 <div align="center">
-  <img src="https://huddle.eurostarsoftwaretesting.com/wp-content/uploads/2014/07/code-minions.gif" width="600" height="300" />
+  <img src="https://huddle.eurostarsoftwaretesting.com/wp-content/uploads/2014/07/code-minions.gif" width="500" height="300" />
 </div>
 
-<p align="center">
+<br>
+<p>
   <img src="https://komarev.com/ghpvc/?username=revathi727&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
@@ -23,7 +24,7 @@
 ## Education
 
 🎓 Bachelor of Technology in Computer Science & Engineering
-  - **Maulana Azad National Institute of Technology, Bhopal**
+  - *Maulana Azad National Institute of Technology, Bhopal*
 
 ## Connect with me
 
