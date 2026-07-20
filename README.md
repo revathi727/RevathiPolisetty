@@ -24,7 +24,7 @@
 ## Education
 
 🎓 Bachelor of Technology in Computer Science & Engineering
-  - *Maulana Azad National Institute of Technology, Bhopal*
+<p style="margin-left: 1.5em;"><em>Maulana Azad National Institute of Technology, Bhopal</em></p>
 
 ## Connect with me
 
