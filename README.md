@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Revathi Polisetty</h1>
 <h3 align="center">Software Engineer who loves coding, design, optimization and fixing</h3>
 <div align="center">
-  <img src="https://huddle.eurostarsoftwaretesting.com/wp-content/uploads/2014/07/code-minions.gif" width="500" height="300" />
+  <img src="https://huddle.eurostarsoftwaretesting.com/wp-content/uploads/2014/07/code-minions.gif" width="400" height="376" />
 </div>
 
 <br>
